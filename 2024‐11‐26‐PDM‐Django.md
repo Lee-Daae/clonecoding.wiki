@@ -33,6 +33,7 @@ source ~/.zshrc
  PDM: 프로젝트별 가상환경 관리를 위해 init 필요
 
 - PDM으로 Django 설치 및 프로젝트 생성
+```bash
 # 1. PDM 초기화
 pdm init
 # - Python 인터프리터 선택: 0 입력
@@ -45,16 +46,19 @@ pdm add django
 
 # 3. Django 프로젝트 생성
 pdm run django-admin startproject pragmatic
-
+```
 ## 3. 가상환경 설정
 가상환경 확인 및 활성화
+```bash
 # 가상환경 목록 확인
 pdm venv list
 
 # 가상환경 활성화
 source .venv/bin/activate
+```
 
 ## 4. Django 서버 실행
+```bash
 # pragmatic 폴더로 이동
 cd pragmatic
 
@@ -63,14 +67,16 @@ pdm run python manage.py migrate
 
 # 서버 실행
 pdm run python manage.py runserver
-
+```
 ## 주요 파일 구조
+```bash
 Copyifnpin/
 ├── .venv/              # 가상환경
 ├── .pdm-python         # PDM 설정
 ├── pdm.lock           # 의존성 잠금 파일
 ├── pyproject.toml     # 프로젝트 설정
 └── pragmatic/         # Django 프로젝트
+```
 
 ## 참고사항
 PDM은 자동으로 가상환경을 관리하므로 별도의 venv나 virtualenv가 불필요
