@@ -26,7 +26,7 @@ export PATH="/Users/lee/Library/Python/3.13/bin:$PATH"
 # 설정 적용
 source ~/.zshrc
 
-2. Django 프로젝트 설정
+## 2. Django 프로젝트 설정
 - PDM vs pip 차이점
 
  pip: 글로벌 설치로 즉시 사용 가능
@@ -46,7 +46,7 @@ pdm add django
 # 3. Django 프로젝트 생성
 pdm run django-admin startproject pragmatic
 
-3. 가상환경 설정
+## 3. 가상환경 설정
 가상환경 확인 및 활성화
 # 가상환경 목록 확인
 pdm venv list
@@ -54,7 +54,7 @@ pdm venv list
 # 가상환경 활성화
 source .venv/bin/activate
 
-4. Django 서버 실행
+## 4. Django 서버 실행
 # pragmatic 폴더로 이동
 cd pragmatic
 
@@ -64,7 +64,7 @@ pdm run python manage.py migrate
 # 서버 실행
 pdm run python manage.py runserver
 
-주요 파일 구조
+## 주요 파일 구조
 Copyifnpin/
 ├── .venv/              # 가상환경
 ├── .pdm-python         # PDM 설정
@@ -72,5 +72,5 @@ Copyifnpin/
 ├── pyproject.toml     # 프로젝트 설정
 └── pragmatic/         # Django 프로젝트
 
--참고사항-
+## 참고사항
 PDM은 자동으로 가상환경을 관리하므로 별도의 venv나 virtualenv가 불필요
