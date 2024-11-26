@@ -25,7 +25,7 @@ export PATH="/Users/lee/Library/Python/3.13/bin:$PATH"
 
 # 설정 적용
 source ~/.zshrc
-
+₩₩₩
 ## 2. Django 프로젝트 설정
 - PDM vs pip 차이점
 
