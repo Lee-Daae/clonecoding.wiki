@@ -43,3 +43,27 @@ ifnpin 폴더를 VSCode로 열기
 [설정 코드 참고 링크](https://www.reddit.com/r/django/comments/y6gsic/auto_import_for_vscode/?rdt=38199)
 
 cf) 문제를 해결하려다 Auto Import 확장 프로그램을 설치했는데 해결되지 않았고 settings.json 파일 수정 후 적용되어 자동 완성이 빨라졌다.
+
+## Accountapp 구현
+
+### 주요 구현 포인트
+- Django의 기본 User 모델 활용
+- UserCreationForm을 통한 회원가입 구현
+- CreateView를 상속한 클래스 기반 뷰 사용
+
+### URL 패턴 'accountapp:hello_world' `앱이름:URL이름`
+accountapp:hello_world는 /account/hello_world/와 같은 실제 URL로 변환
+
+#### 1. urls.py에서 앱 네임스페이스 설정
+```python
+# accountapp/urls.py
+app_name = "accountapp"  # 네임스페이스 설정
+
+urlpatterns = [
+   path('hello_world/', hello_world, name='hello_world'),  # URL 이름 설정
+]
+```
+#### 2. 템플릿에서 사용
+```html
+<form action="{% url 'accountapp:hello_world' %}" method="post">
+```
