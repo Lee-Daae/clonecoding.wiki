@@ -16,7 +16,7 @@ path('', ArticleListView.as_view(), name='home'),
 ```
 ## Material Icons 추가
 Google Material Icons를 사용하여 아이콘 추가:
-htmlCopy<a class="material-icons" href="{% url 'accountapp:update' pk=user.pk %}">
+<a class="material-icons" href="{% url 'accountapp:update' pk=user.pk %}">
     settings
 </a>
 <a class="material-icons" href="{% url 'accountapp:delete' pk=user.pk %}">
@@ -32,7 +32,7 @@ django-environ 설치:
 Copypdm add django-environ
 
 settings.py에 추가:
-pythonCopyimport environ
+import environ
 import os
 
 env = environ.Env(
@@ -45,7 +45,7 @@ environ.Env.read_env(os.path.join(BASE_DIR, '.env'))
 SECRET_KEY = env('SECRET_KEY')
 
 .env 파일 생성 및 SECRET_KEY 설정:
-CopySECRET_KEY=your_secret_key_here
+SECRET_KEY=your_secret_key_here
 
 
 ## Docker와 Nginx 연결
@@ -68,7 +68,7 @@ nginxCopyserver {
 ## 정적 파일 처리
 
 Django 컨테이너의 static content 수집:
-Copypython manage.py collectstatic
+python manage.py collectstatic
 
 수집된 static content를 Nginx 컨테이너와 연결
 
@@ -82,7 +82,7 @@ Article.objects.filter(project__in=projects)
 
 ## Gunicorn 설정
 Dockerfile에 Gunicorn 설치 및 실행 명령 추가:
-dockerfileCopyFROM python:3.13.0
+FROM python:3.13.0
 WORKDIR /home/
 RUN git clone https://github.com/Lee-Daae/clonecoding.git
 WORKDIR /home/clonecoding/
