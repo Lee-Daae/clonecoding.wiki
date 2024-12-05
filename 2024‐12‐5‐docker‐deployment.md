@@ -26,7 +26,7 @@ Google Material Icons를 사용하여 아이콘 추가:
 [Google Material Icons](https://material.io/resources/icons/?style=baseline)
 [Google Material Icons Github](https://github.com/google/material-design-icons)
 
-## 환경 변수 설정
+## 시크릿 키를 위한 환경 변수 설정
 
 django-environ 설치:
 Copypdm add django-environ
@@ -58,7 +58,6 @@ nginxCopyserver {
     listen 80;
     server_name example.org;
     access_log  /var/log/nginx/example.log;
-
     location / {
         proxy_pass http://127.0.0.1:8000;
         proxy_set_header Host $host;
@@ -84,6 +83,6 @@ Article.objects.filter(project__in=projects)
 Dockerfile에 Gunicorn 설치 및 실행 명령 추가:
 FROM python:3.13.0
 WORKDIR /home/
-RUN git clone https://github.com/Lee-Daae/clonecoding.git
+RUN git clone 
 WORKDIR /home/clonecoding/
 ...
