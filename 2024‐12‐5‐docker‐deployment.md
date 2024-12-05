@@ -29,7 +29,7 @@ Google Material Icons를 사용하여 아이콘 추가:
 ## 시크릿 키를 위한 환경 변수 설정
 
 django-environ 설치:
-Copypdm add django-environ
+pdm add django-environ
 
 settings.py에 추가:
 import environ
