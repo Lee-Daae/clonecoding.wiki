@@ -1,10 +1,6 @@
 관련 Issue: [#7](https://github.com/Lee-Daae/clonecodingg/issues/7)
 
-# 도커 배포
-
-## 정적 콘텐츠 관리
-- Django의 정적 콘텐츠를 한 곳에 모으기 위해 사용하는 명령어: `python manage.py collectstatic`
-- 이 명령어는 Nginx와 연결해야 하는 새로운 디렉토리 경로를 생성
+# 도커 배포2
 
 ## 환경 분리
 ### 개발 환경과 배포 환경 분리
