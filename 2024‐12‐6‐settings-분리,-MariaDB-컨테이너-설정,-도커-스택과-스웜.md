@@ -1,4 +1,4 @@
-관련 Issue: [#7](https://github.com/Lee-Daae/clonecodingg/issues/7)
+관련 Issue: [#7](https://github.com/Lee-Daae/clonecoding/issues/7)
 
 # 도커 배포2
 
